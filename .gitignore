@@ -1,0 +1,12 @@
+# Compiled files
+*.exe
+*.o
+*.dll
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build folders
+build/
